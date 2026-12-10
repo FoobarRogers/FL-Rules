@@ -25,6 +25,8 @@ payload:
   - DOMAIN,prod-official-eur-dp01.starrails.com
   - DOMAIN,prod-official-usa-dp01.starrails.com
   - DOMAIN,prod-official-cht-dp01.starrails.com
+  # Petit Planet international patch CDN
+  - DOMAIN,autopatchos.hygxbgd.com
   # Legacy international SDK/API endpoints
   - DOMAIN,hk4e-sdk-os.mihoyo.com
   - DOMAIN,hk4e-api-os.mihoyo.com
